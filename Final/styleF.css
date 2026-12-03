@@ -1,0 +1,574 @@
+        :root {
+            /* Color Palette - 5 Core Colors */
+            --color-primary: #119DA4;     /* Dark Cyan - Main Brand Color */
+            --color-secondary: #19647E;   /* Blue Slate - Complementary Action Color */
+            --color-accent: #4b3f72;      /* Vintage Grape - Highlight / Warning Color */
+            --color-neutral: #1F2041;     /* Space Indigo - Neutral Text and Background */
+            --color-highlight: #FFC857;   /* Golden Pollen - Accent / Attention Color */
+            
+            /* Derived Colors for Flexibility */
+            --color-background: color-mix(in srgb, var(--color-neutral) 10%, white);
+            --color-text-dark: var(--color-neutral);
+            --color-text-light: white;
+
+            /* Typography */
+            --font-primary: "forma-djr-micro", sans-serif;
+            --font-secondary: "neue-kabel", sans-serif;
+
+            /* Spacing System */
+            --spacing-xs: 0.25rem;
+            --spacing-sm: 0.5rem;
+            --spacing-md: 1rem;
+            --spacing-lg: 1.5rem;
+            --spacing-xl: 2rem;
+
+            /* Border Radius */
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            font-weight: 500;
+            font-style: normal;
+            line-height: 1.6;
+            background-color: var(--color-background);
+            color: var(--color-text-dark);
+            padding: var(--spacing-xl);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Typography Styles */
+        h1 {
+            font-family: var(--font-secondary);
+            font-size: 3rem;
+            font-weight: 900;
+            font-style: normal;
+            margin-bottom: var(--spacing-md);
+            color: var(--color-primary);
+        }
+
+        h2 {
+            font-family: var(--font-secondary);
+            font-size: 2rem;
+            font-weight: 900;
+            font-style: normal;
+            margin-bottom: var(--spacing-md);
+            color: var(--color-secondary);
+        }
+
+        h3 {
+            font-family: var(--font-secondary);
+            font-size: 1.5rem;
+            font-weight: 900;
+            font-style: normal;
+            margin-bottom: var(--spacing-sm);
+            color: var(--color-accent);
+        }
+
+        .body-text {
+            font-size: 1rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .small-text {
+            font-size: 0.75rem;
+            color: color-mix(in srgb, var(--color-text-dark) 70%, transparent);
+        }
+        
+/* Header */
+
+.site-header {
+    background-color: var(--color-primary);
+    padding: var(--spacing-sm) var(--spacing-md);
+}
+
+.site-header h1 {
+    color: white;
+    margin-bottom: 0;
+}
+
+/* Main Layout */
+
+body {
+    background-color: white;
+    padding: 0;
+}
+
+
+/* Main Layout */
+
+
+.main-layout {
+    display: grid;
+    grid-template-columns: 2.3fr 1fr;
+    gap: var(--spacing-xl);
+    padding: var(--spacing-xl);
+    padding-right: var(--spacing-sm);
+    min-height: calc(100vh - 100px);
+}
+
+/* Left Content */
+
+
+/* Generate First Number Button */
+
+.first-number-action {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--spacing-lg);
+}
+
+.generate-first-button {
+    padding: var(--spacing-md) var(--spacing-xl);
+    border: none;
+    border-radius: var(--radius-md);
+
+    background-color: var(--color-primary);
+    color: white;
+
+    font-family: var(--font-primary);
+    font-size: 1.1rem;
+    font-weight: 900;
+
+    cursor: pointer;
+}
+
+.generate-first-button:hover {
+    background-color: var(--color-secondary);
+}
+
+.countdown-display {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Countdown inside the Generate button area */
+
+#countdown {
+    font-family: var(--font-secondary);
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--color-accent);
+    margin: 0;
+    text-align: center;
+}
+
+/* Make sure hidden elements stay hidden */
+[hidden] {
+    display: none !important;
+}
+
+/* Phone Number Display */
+
+.phone-number-display {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
+}
+
+/* Individual Number Boxes */
+
+.number-box {
+    border: 2px solid var(--color-secondary);
+    border-radius: var(--radius-md);
+    
+    width: 120px;
+    height: 65px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: white;
+}
+
+/* Generated Numbers */
+
+.generated-number {
+    font-family: var(--font-secondary);
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--color-primary);
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+/* Dashes Between Number Boxes */
+
+.number-dash {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--color-secondary);
+}
+
+
+/* Responsive Phone Number Display */
+
+@media (max-width: 600px) {
+    .phone-number {
+        gap: var(--spacing-sm);
+    }
+
+    .phone-box {
+        width: 28%;
+        height: 80px;
+    }
+
+    .phone-box-large {
+        width: 36%;
+    }
+}
+
+
+/* Center Phone Number */
+
+.phone-number-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
+}
+
+/* Arrow */
+
+.section-arrow {
+    display: flex;
+    justify-content: center;
+    margin: var(--spacing-lg) 0;
+}
+
+.section-arrow span {
+    font-size: 3.5rem;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--color-secondary);
+    -webkit-text-stroke: 1px var(--color-secondary);
+}
+
+/* Number Input Panel */
+
+.number-input-panel {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: var(--spacing-md);
+    border: 2px solid var(--color-secondary);
+    border-radius: var(--radius-md);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+
+    background-color: white;
+}
+/* Plus / Minus Toggle */
+
+.operation-toggle {
+    display: flex;
+    border: 2px solid var(--color-secondary);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.operation-toggle input {
+    display: none;
+}
+
+.operation-toggle label {
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-family: var(--font-secondary);
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--color-secondary);
+    cursor: pointer;
+    min-width: 42px;
+    text-align: center;
+}
+
+.operation-toggle input:checked + label {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.operation-toggle label + input + label {
+    border-left: 1px solid var(--color-secondary);
+}
+
+/* Number Entry */
+
+.number-entry {
+    flex: 1;
+    min-width: 0;
+}
+
+.number-entry input {
+    width: 100%;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-sm);
+
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    color: var(--color-text-dark);
+}
+
+.number-entry input:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.number-entry input::placeholder {
+    color: #888;
+}
+
+/* Calculate Button */
+
+.calculate-button {
+    padding: var(--spacing-md) var(--spacing-lg);
+    border: none;
+    border-radius: var(--radius-md);
+
+    background-color: var(--color-primary);
+    color: white;
+
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    font-weight: 900;
+
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.calculate-button:hover {
+    background-color: var(--color-secondary);
+}
+
+/* Calculated Number Display */
+
+.calculated-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
+}
+
+/* Calculated Number Headings */
+
+.calculated-number h2 {
+    font-family: var(--font-secondary);
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--color-primary);
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+/* Bottom Action Buttons */
+
+.number-actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+}
+
+.restart-button,
+.next-number-button {
+    padding: var(--spacing-md) var(--spacing-lg);
+    border: none;
+    border-radius: var(--radius-md);
+
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    font-weight: 900;
+
+    color: white;
+    cursor: pointer;
+}
+
+.restart-button {
+    background-color: var(--color-primary);
+}
+
+.next-number-button {
+    background-color: var(--color-primary);
+}
+
+.restart-button:hover {
+    background-color: var(--color-secondary);
+}
+
+.next-number-button:hover {
+    background-color: var(--color-secondary);
+}
+
+/* Responsive Buttons */
+
+@media (max-width: 768px) {
+    .number-input-panel {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .number-actions {
+        flex-wrap: wrap;
+    }
+
+    .number-actions button {
+        flex: 1;
+    }
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+    .number-input-panel {
+        flex-wrap: wrap;
+    }
+
+    .number-entry {
+        flex-basis: 100%;
+    }
+
+    .calculate-button {
+        flex: 1;
+    }
+
+    .phone-number-display {
+        gap: var(--spacing-sm);
+    }
+}
+
+
+
+.right-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    padding-right: 0;
+}
+
+
+/* Information Box */
+
+.info-box,
+.easy-mode-box {
+    border: 3px solid var(--color-secondary);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-xl);
+    background-color: white;
+}
+
+.info-box {
+    min-height: 350px;
+}
+
+/* Easy Mode Box */
+
+.easy-mode-box {
+    min-height: 85px;
+    padding: var(--spacing-md) var(--spacing-xl);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+}
+
+.easy-mode-box h2 {
+    margin-bottom: 0;
+}
+
+/* CSS-Only Toggle */
+
+.toggle {
+    position: relative;
+    display: inline-block;
+    width: 56px;
+    height: 30px;
+    flex-shrink: 0;
+}
+
+.toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background-color: #ccc;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.toggle-slider::before {
+    content: "";
+    position: absolute;
+    height: 22px;
+    width: 22px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.toggle input:checked + .toggle-slider {
+    background-color: var(--color-primary);
+}
+
+.toggle input:checked + .toggle-slider::before {
+    transform: translateX(26px);
+}
+
+.toggle input:focus-visible + .toggle-slider {
+    outline: 3px solid var(--color-highlight);
+    outline-offset: 3px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+    .main-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .left-content {
+        min-height: 200px;
+    }
+
+    .info-box {
+        min-height: 300px;
+    }
+
+    .easy-mode-box {
+        min-height: 100px;
+    }
+
+    .site-header {
+    background-color: var(--color-primary);
+    padding: var(--spacing-sm) var(--spacing-xl);
+}
+
+}

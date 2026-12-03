@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dial the Digits</title>
+    <link rel="stylesheet" href="styleF.css">
+    <link rel="stylesheet" href="https://use.typekit.net/bpp6fiy.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <h1>DIAL THE DIGITS</h1>
+        </div>
+    </header>
+
+    <main class="container main-layout">
+
+
+
+
+<section class="left-content">
+
+
+    <!-- Generate First Number Button -->
+    <div class="first-number-action" id="first-number-action"> 
+     <button type="button" class="generate-first-button" id="generate-first-button">Generate first number</button>
+    </div>
+
+    <div class="countdown-display">
+    <h2 id="countdown" hidden></h2>
+    </div>
+
+    
+    <!-- Generated Phone Number -->
+    <div class="phone-number-display">
+
+        <div class="number-box">
+            <h2 class="generated-number" id="generated-area"></h2>
+        </div>
+
+        <span class="number-dash">-</span>
+
+        <div class="number-box">
+            <h2 class="generated-number" id="generated-prefix"></h2>
+        </div>
+
+        <span class="number-dash">-</span>
+
+        <div class="number-box">
+            <h2 class="generated-number" id="generated-lineNumber"></h2>
+        </div>
+
+    </div>
+
+    <!-- Arrow to Input Section -->
+    <div class="section-arrow">
+        <span>&#8595;</span>
+    </div>
+
+    <!-- Number Input Panel -->
+    <div class="number-input-panel">
+
+        <!-- Plus / Minus Toggle -->
+        <div class="operation-toggle">
+
+            <input type="radio" name="operation"
+                   id="addition" value="plus" checked>
+
+            <label for="addition">+</label>
+
+            <input type="radio" name="operation"
+                   id="subtraction" value="minus">
+
+            <label for="subtraction">-</label>
+
+        </div>
+
+        <!-- Number Entry -->
+        <div class="number-entry">
+            <input
+                type="number"
+                id="user-number"
+                placeholder="Enter number here"
+                aria-label="Enter number here"
+            >
+        </div>
+
+        <!-- Calculate Button -->
+        <button type="button" class="calculate-button">
+            Calculate!
+        </button>
+
+    </div>
+
+    <!-- Arrow to Calculated Number -->
+    <div class="section-arrow">
+        <span>&#8595;</span>
+    </div>
+
+    <!-- Calculated Phone Number -->
+    <div class="phone-number-display calculated-number">
+
+        <div class="number-box" id="calculated-area">
+            <h2>123</h2>
+        </div>
+
+        <span class="number-dash">-</span>
+
+        <div class="number-box" id="calculated-prefix">
+            <h2>456</h2>
+        </div>
+
+        <span class="number-dash">-</span>
+
+        <div class="number-box" id="calculated-lineNumber">
+            <h2>7890</h2>
+        </div>
+
+    </div>
+
+    <!-- Bottom Action Buttons -->
+    <div class="number-actions">
+
+        <button type="button" class="restart-button">
+            Restart
+        </button>
+
+        <button type="button" class="next-number-button">
+            Generate next number
+        </button>
+
+    </div>
+
+</section>
+
+
+
+
+        <aside class="right-content">
+
+            <section class="info-box">
+                <h2>How it works:</h2>
+
+                <ol>
+                    <li>Press "Generate First Number" to start! This will generate a number and start the 15 second timer.</li>
+                    <li>Toggle plus or minus and enter the number you would have to add or subtract to get the number you want.</li>
+                    <li>Press "Calculate!" to see the result. If it's correct, move on. If it's not, press "Restart".</li>
+                    <li>Continue until you have the desired phone number, then press "Dial"!</li>
+                </ol>
+            </section>
+
+            <section class="easy-mode-box">
+                <h2>Easy Mode</h2>
+
+                <label class="toggle">
+                    <input type="checkbox" id="easy-mode" aria-label="Toggle Easy Mode">
+                    <span class="toggle-slider"></span>
+                </label>
+            </section>
+
+        </aside>
+
+    </main>
+<script src="final.js"></script>
+</body>
+</html>
