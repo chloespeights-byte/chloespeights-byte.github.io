@@ -361,26 +361,6 @@ body {
     background-color: var(--color-secondary);
 }
 
-/* Calculated Number Display */
-
-.calculated-number {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: var(--spacing-md);
-    margin-top: var(--spacing-md);
-}
-
-/* Calculated Number Headings */
-
-.calculated-number h2 {
-    font-family: var(--font-secondary);
-    font-size: 2rem;
-    font-weight: 900;
-    color: var(--color-primary);
-    margin: 0;
-    letter-spacing: 2px;
-}
 
 /* Bottom Action Buttons */
 
