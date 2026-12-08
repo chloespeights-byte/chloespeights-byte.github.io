@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function() {
     const easyModeToggle = document.getElementById("easy-mode");
 
     let countdownInterval = null;
-    let timeLeft = 15;
+    let timeLeft = 20;
     let timerStarted = false;
     let currentStage = 0;
     let currentNumber = 0;
@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", function() {
         clearInterval(countdownInterval);
         roundOver = false;
         countdownDisplay.hidden = false;
-        timeLeft = easyModeToggle.checked ? 30 : 15; //time left based on if easy mode is toggled on or off
+        timeLeft = easyModeToggle.checked ? 30 : 20; //time left based on if easy mode is toggled on or off
         countdownDisplay.textContent = timeLeft;
         timerStarted = true;
 
@@ -175,7 +175,7 @@ document.addEventListener("DOMContentLoaded", function() {
         countdownInterval = null;
         timerStarted = false;
         roundOver = false;
-        timeLeft = 15;
+        timeLeft = 20;
         currentStage = 0;
         currentNumber = 0;
 
