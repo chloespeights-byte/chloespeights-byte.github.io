@@ -6,6 +6,12 @@ document.addEventListener("DOMContentLoaded", function() {
     const prefixDisplay = document.getElementById("generated-prefix");
     const lineNumberDisplay = document.getElementById("generated-lineNumber");
     const finalPhoneNumberDisplay = document.getElementById("final-phone-number");
+    
+    const numberDisplays = [
+        areaCodeDisplay,
+        prefixDisplay,
+        lineNumberDisplay
+    ];
 
     const countdownDisplay = document.getElementById("countdown");
     const calculateButton = document.querySelector(".calculate-button");
@@ -83,7 +89,7 @@ document.addEventListener("DOMContentLoaded", function() {
                 timeLeft = 0;
                 roundOver = true;
                 countdownDisplay.textContent = "TIME'S UP!";
-
+                
                 calculateButton.hidden = true;
                 nextNumberButton.hidden = true;
             } else {
