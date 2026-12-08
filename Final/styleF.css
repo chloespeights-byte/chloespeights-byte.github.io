@@ -401,6 +401,12 @@ body {
     background-color: var(--color-secondary);
 }
 
+#final-phone-number {
+    text-align: center;
+    width: 100%;
+    padding: var(--spacing-lg);
+}
+
 /* Responsive Buttons */
 
 @media (max-width: 768px) {
